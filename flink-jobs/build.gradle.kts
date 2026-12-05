@@ -9,9 +9,9 @@ repositories {
     mavenCentral()
 }
 
-val flinkVersion = "2.3.0"
+val flinkVersion = "2.3.1"
 val icebergVersion = "1.12.0"
-val kafkaConnectorVersion = "5.0.0-2.2"
+val kafkaConnectorVersion = "5.1.0-2.3"
 
 dependencies {
     // Apache Flink 2.x dependencies (flink-java removed in 2.x)
